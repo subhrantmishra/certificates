@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&family=Oswald:wght@200..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+.hero {
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.hero h1 {
+    font-family: 'Irish Grover', cursive;
+    font-size: 3.2rem;
+    letter-spacing: 2px;
+}
+
+
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    margin-top: 8px;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+/* Divider Line */
+.line {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    margin: 18px auto;
+    border-radius: 10px;
+}
+
+
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            rgba(15, 23, 42, 0.55),
+            rgba(15, 23, 42, 0.55)
+        ),
+        url("./bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+
+/* Header */
+header {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+header p {
+    opacity: 0.8;
+    margin-top: 8px;
+}
+
+/* Container */
+.container {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Card */
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 25px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    position: relative;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    background: linear-gradient(135deg, transparent, rgba(255,255,255,0.15));
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Card Content */
+.card-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+/* View Button */
+.view {
+    margin-top: 18px;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    color: white;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.view:hover {
+    opacity: 0.85;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+}
