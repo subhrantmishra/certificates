@@ -58,6 +58,11 @@ const certificates = [
         title: "Synergy2.0 Certificate",
         description: "Synergy2.0 Volunteer",
         file: "certificates/Subhrant.pdf"
+    },
+    {
+        title: "CodeVirus Quiz Certificate",
+        description: "Cyber Security Quiz",
+        file: "certificates/Subhrant Mishra CoM Certificate.png"
     }
 ];
 
